@@ -1,0 +1,21 @@
+# 1. Create a dictionary from two lists
+keys = ["apple", "banana", "orange"]
+values = [3, 5, 2]
+
+fruit_dictionary = dict(zip(keys, values))
+print(fruit_dictionary)
+
+# 2. Count the favorite fruits of 5 users
+fruit_counts = {}
+
+for person in range(5):
+    fruit = input("Enter your favorite fruit: ")
+
+    if fruit in fruit_counts:
+        fruit_counts[fruit] += 1
+    else:
+        fruit_counts[fruit] = 1
+
+print("\nFruit counts:")
+for fruit, count in fruit_counts.items():
+    print(f"{fruit} : {count}")
